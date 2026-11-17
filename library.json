@@ -24,7 +24,7 @@
     {
       "machineName": "H5P.StoryMap",
       "majorVersion": 1,
-      "minorVersion": 0
+      "minorVersion": 1
     },
     {
       "machineName": "FontAwesome",
@@ -52,6 +52,11 @@
       "minorVersion": 5
     },
     {
+      "machineName": "H5P.Collage",
+      "majorVersion": 0,
+      "minorVersion": 3
+    },
+    {
       "machineName": "H5P.Image",
       "majorVersion": 1,
       "minorVersion": 1
@@ -69,7 +74,7 @@
     {
       "machineName": "H5P.CoursePresentation",
       "majorVersion": 1,
-      "minorVersion": 26
+      "minorVersion": 27
     },
     {
       "machineName": "H5P.Dialogcards",
@@ -79,17 +84,17 @@
     {
       "machineName": "H5P.ImageHotspots",
       "majorVersion": 1,
-      "minorVersion": 10
+      "minorVersion": 11
     },
     {
       "machineName": "H5P.ImageJuxtaposition",
       "majorVersion": 1,
-      "minorVersion": 5
+      "minorVersion": 6
     },
     {
       "machineName": "H5P.InteractiveVideo",
       "majorVersion": 1,
-      "minorVersion": 27
+      "minorVersion": 28
     }
   ]
 }
